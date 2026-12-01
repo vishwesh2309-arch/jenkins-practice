@@ -1,1 +1,1 @@
-echo "Hello from app version 1"
+echo "Hello from app version 2" 
